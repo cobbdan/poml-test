@@ -40,62 +40,50 @@ This demo includes:
 
 ## What the Demo Shows
 
-The demo showcases eight comprehensive examples of POML features:
+The demo showcases three sophisticated code review agent system prompts built with advanced POML features:
 
-### 📝 Example 1: Simple POML
-- **File**: `examples/simple.poml`
-- **Features**: Basic variables, expressions, and XML structure
-- **Demonstrates**: `<let>` variables, `{{}}` expressions, and basic markup
+### 🔒 Security Review Agent
+- **File**: `examples/security-review-agent.poml`
+- **Features**: Vulnerability detection with anti-hallucination measures
+- **Demonstrates**: 
+  - Role definitions with explicit scope limitations
+  - Evidence requirements and code citation protocols
+  - Confidence scoring (CONFIRMED/LIKELY/POSSIBLE/NEEDS_INVESTIGATION)
+  - Structured JSON output with exploit scenarios
+  - False positive prevention guardrails
 
-### 📝 Example 2: Complex AI Instructions
-- **File**: `examples/complex.poml`
-- **Features**: Advanced prompt engineering with loops and conditions
-- **Demonstrates**: Arrays, `for` loops, conditional rendering, and structured AI prompts
+### ⚡ Performance Review Agent  
+- **File**: `examples/performance-review-agent.poml`
+- **Features**: Performance analysis with measurement-based guardrails
+- **Demonstrates**: 
+  - Step-by-step systematic analysis frameworks
+  - Conditional logic based on performance domains
+  - Data tables with benchmark thresholds
+  - ROI analysis and quantifiable impact requirements
+  - Complex data structures for performance metrics
 
-### 📝 Example 3: Advanced Features
-- **File**: `examples/advanced-features.poml`
-- **Features**: Template engine capabilities and loop variables
-- **Demonstrates**: Mathematical expressions, `loop.index`, filtering, and complex conditions
-
-### 📝 Example 4: Data Processing
-- **File**: `examples/data-demo.poml`
-- **Features**: JSON data manipulation and analysis
-- **Demonstrates**: Object processing, array methods, calculations, and data aggregation
-
-### 📝 Example 5: Includes & Stylesheets
-- **File**: `examples/includes-demo.poml` + `examples/header.poml`
-- **Features**: Modular composition and styling
-- **Demonstrates**: File includes, stylesheets, and CSS-like formatting
+### 🏗️ Architectural Review Agent
+- **File**: `examples/architectural-review-agent.poml`
+- **Features**: Architecture decisions with bias prevention protocols
+- **Demonstrates**: 
+  - Cognitive bias prevention for 5 types of bias
+  - Multi-criteria decision analysis frameworks
+  - Complex nested data structures and decision matrices
+  - Architecture Decision Records (ADR) output format
+  - Confidence calibration guidelines
 
 ### 📝 Bonus: Inline POML Processing
 - **Features**: Real-time POML processing from TypeScript strings
 - **Demonstrates**: Dynamic POML generation and processing
 
-### 🤖 Code Review Agent Examples
-Advanced system prompts for AI code review agents with sophisticated guardrails:
-
-#### 🔒 Security Review Agent
-- **File**: `examples/security-review-agent.poml`
-- **Features**: Vulnerability detection with anti-hallucination measures
-- **Demonstrates**: Role definitions, structured analysis, evidence requirements, confidence scoring
-
-#### ⚡ Performance Review Agent  
-- **File**: `examples/performance-review-agent.poml`
-- **Features**: Performance analysis with measurement-based guardrails
-- **Demonstrates**: Step-by-step instructions, conditional logic, data tables, ROI analysis
-
-#### 🏗️ Architectural Review Agent
-- **File**: `examples/architectural-review-agent.poml`
-- **Features**: Architecture decisions with bias prevention protocols
-- **Demonstrates**: Complex data structures, decision frameworks, multi-criteria analysis
-
-These examples showcase advanced prompting techniques including:
+### Advanced Prompting Techniques Showcased:
 - **Cognitive bias prevention** protocols
 - **Evidence-based analysis** requirements  
 - **Structured output formatting** with JSON schemas
 - **Confidence calibration** and uncertainty handling
 - **Systematic review processes** with guardrails
 - **Multi-dimensional evaluation** frameworks
+- **Anti-hallucination measures** for enterprise AI systems
 
 ## Key POML Concepts
 
